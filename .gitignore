@@ -1,0 +1,18 @@
+# Bağımlılıklar ve derleme
+node_modules/
+dist/
+
+# Yerel ayarlar ve gizli bilgiler
+.env
+.env.*
+!.env.example
+*.local
+
+# Günlükler
+*.log
+
+# Editör ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
